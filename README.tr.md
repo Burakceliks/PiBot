@@ -84,18 +84,6 @@ Sorular sormak, Botlarınızın neler yaptığını paylaşmak ve yeni sürümle
 
 Sorun bildirimleri (issue) ve çekme istekleri (pull request) memnuniyetle karşılanır. Lütfen önce [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını ve [AGENTS.md](AGENTS.md) içindeki kuralları okuyun; güvenlik sorunlarını herkese açık issue'larda değil, [SECURITY.md](SECURITY.md) dosyasında açıklandığı şekilde bildirin.
 
-## Katkıda bulunanlar
-
-Pi Bot'a katkıda bulunan herkese teşekkürler. GitHub üzerindeki [katkı etkinliğine](https://github.com/w01fb0ss/PiBot/graphs/contributors) göz atın.
-
-<!-- CONTRIBUTORS:START -->
-- [@w01fb0ss](https://github.com/w01fb0ss)
-- [@agooll](https://github.com/agooll)
-- [@rajnishmanitiwari](https://github.com/rajnishmanitiwari)
-- [@juemimgcd](https://github.com/juemimgcd)
-- [@eltociear](https://github.com/eltociear)
-<!-- CONTRIBUTORS:END -->
-
 ## Yıldız Geçmişi
 
 <a href="https://www.star-history.com/#w01fb0ss/PiBot&Date">

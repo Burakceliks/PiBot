@@ -29,6 +29,7 @@ The "brain" runs on your machine too: chats, files, memory and keys stay local, 
 model provider you choose sees the prompts you send.
 
 Website and downloads: <https://pibot.space> · User guide: [docs/guide](docs/guide/README.md) · Online docs: <https://pibot.space/en/guides/>
+
 ## What's new in v0.1.0
 
 Pi Bot's first public beta brings conversation import, task assignment, group collaboration and
